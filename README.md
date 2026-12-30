@@ -309,7 +309,7 @@ Through this project, I learned:
 - How to apply probability concepts to student-related data.
 
 ## Video Explanation Link 
-Video Link:- 
+Video Link:- https://drive.google.com/file/d/1F-EfKUSA0gOG56WW_OgeL1bgG6rav8qO/view?usp=sharing
 
 
 ## 👤 Author
